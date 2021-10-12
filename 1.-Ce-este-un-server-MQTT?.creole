@@ -1,5 +1,0 @@
-**1. Ce este un server MQTT?**
-   
-       MQTT ("MQ Telemetry Transport") este un protocol de transmitere a mesajelor bazat pe sistemul de publicare-abonare ("publish-subscribe"). Orice protocol care poate asigura transmiterea o conexiune ordonată, fără pierderi și bidirecțtională poate suporta 
-MQTT, însă de obicei rulează pe TCP/IP.\\
-       Protocolul publicare-abonare presupune ca cei care publică mesaje nu le vor trimite direct la receptori, în schimb mesajele sunt categorisite în funcție de subiect ("topic"). Mesajele ajung apoi la un "broker" care trimite mesajele mai departe la toți clienții care sunt abonați la respectivul topic.
