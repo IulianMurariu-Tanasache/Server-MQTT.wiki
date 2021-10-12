@@ -5,3 +5,4 @@
 * https://mqtt.org/
 * https://developer.ibm.com/articles/iot-mqtt-why-good-for-iot/
 * https://www.openvision.ro/blog/academia-it/mqtt/
+* https://www.hwlibre.com/ro/MQTT/
