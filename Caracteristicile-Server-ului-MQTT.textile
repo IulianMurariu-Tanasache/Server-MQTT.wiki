@@ -13,6 +13,7 @@ Trimiteți și primiți mesaje: odată ce conexiunea este stabilită, se public�
 Menținerea conexiunii: pentru a garanta că conexiunea rămâne deschisă, clienții pot trimite periodic un pachet PINGREQ care va fi asociat cu un pachet PINGRESP de pe server.
 Încheie conexiunea: când un client se deconectează, acesta trimite un pachet DISCONNECT pentru a raporta acel eveniment.
 Modelul client-server este o structură care distribuie sarcini între furnizorii de resurse sau servicii numite servere și elementele care solicită resurse sau servicii, numite clienți.[1] Adesea, clienții și serverele se află pe mașini fizice diferite și comunică printr-o rețea, dar atât clientul cât și serverul pot sta în același sistem sau pot comunica prin alte mijloace (socket Unix, vsock etc.).
+
 - Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := ceva interesant
 - Autentificare clienți := ceva interesant
 - Implementare mecanism KeepAlive := ceva interesant
