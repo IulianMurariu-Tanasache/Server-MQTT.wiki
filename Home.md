@@ -12,5 +12,6 @@ Profesor coordonator: Nicolae-Alexandru Botezatu
 Cuprins:
 
 [1. Ce este un server MQTT?](https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/1.-Ce-este-un-server-MQTT%3F)  
+[2. Caracteristici ale Server-ului MQTT](https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/Caracteristicile-Server-ului-MQTT)    
 [Bibliografie](https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/Bibliografie)
 
