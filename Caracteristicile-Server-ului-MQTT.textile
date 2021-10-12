@@ -1,7 +1,17 @@
 h3. Caracteristicile Server-ului MQTT
 
-- Vizualizare clienți conectați și abonați, deconectare forțată client: := În general, un serviciu reprezintă o extragere a resurselor informatice, iar un client nu trebuie să fie preocupat de performanțele serverului în timp ce îndeplinește solicitarea și furnizează răspunsul. Clientul trebuie să înțeleagă doar răspunsul bazat pe protocol de nivel aplicație, adică conținutul și formatarea datelor pentru serviciul solicitat.
-Clienții și serverele schimbă mesaje într-un model de mesagerie solicitare-răspuns. Clientul trimite o solicitare, iar serverul returnează un răspuns. Acest schimb de mesaje este un exemplu de comunicare între proces. Pentru a comunica, calculatoarele trebuie să aibă un limbaj comun și trebuie să respecte reguli astfel încât atât clientul cât și serverul să știe la ce să se aștepte. Limba și regulile de comunicare sunt definite într-un protocol de comunicare. 
+- Vizualizare clienți conectați și abonați, deconectare forțată client: := Utilizează protocolul MQTT un filtru, pentru mesajele care sunt trimise fiecărui client, pe baza unor subiecte sau subiecte care sunt organizate ierarhic. În acest fel, un client poate posta un mesaj pe un anumit subiect. În acest fel, toți acei clienți sau dispozitive conectate care se abonează la subiect vor primi mesaje prin intermediul brokerului.
+
+La fel ca MQ, mesajele vor rămâne în coadă și nu se pierd până când clientul nu a primit acel mesaj.
+
+Conexiunile, așa cum am indicat și eu, sunt făcute prin TCP / IP, iar serverul sau brokerul va ține o evidență a clienților conectați. În mod implicit, dispozitivele vor utiliza porturile de comunicații numărul 1883, deși este posibil să întâlniți și portul 8883 dacă utilizați SSL / TLS pentru securitate suplimentară.
+
+Pentru ca conexiunea să fie posibilă, nu este nevoie doar de clienți, servere și porturi. Și alții pachete sau mesaje trimise pentru ca comunicarea să aibă loc:
+
+Stabiliți conexiunea: CONECTARE mesaj / pachet trimis de client cu toate informațiile necesare. Aceste informații includ ID-ul clientului, numele de utilizator, parola etc. Brokerul sau serverul răspunde cu un pachet CONNACK care va informa clientul că conexiunea a fost acceptată, respinsă etc.
+Trimiteți și primiți mesaje: odată ce conexiunea este stabilită, se publică pachetele sau mesajele cu subiectul și sarcina utilă a mesajului trimis brokerului. Pe de altă parte, clientul sau clienții interesați folosesc pachetele SUBSCRIBE și UNSUSCRIBE pentru a se abona sau a retrage respectivul abonament. Brokerul va răspunde, de asemenea, cu un pachet SUBACK și respectiv UNSUBACK pentru a raporta succesul operațiunii solicitate de client.
+Menținerea conexiunii: pentru a garanta că conexiunea rămâne deschisă, clienții pot trimite periodic un pachet PINGREQ care va fi asociat cu un pachet PINGRESP de pe server.
+Încheie conexiunea: când un client se deconectează, acesta trimite un pachet DISCONNECT pentru a raporta acel eveniment.
 Modelul client-server este o structură care distribuie sarcini între furnizorii de resurse sau servicii numite servere și elementele care solicită resurse sau servicii, numite clienți.[1] Adesea, clienții și serverele se află pe mașini fizice diferite și comunică printr-o rețea, dar atât clientul cât și serverul pot sta în același sistem sau pot comunica prin alte mijloace (socket Unix, vsock etc.).
 - Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := ceva interesant
 - Autentificare clienți := ceva interesant
