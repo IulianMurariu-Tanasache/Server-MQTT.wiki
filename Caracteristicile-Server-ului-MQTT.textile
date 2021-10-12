@@ -1,0 +1,10 @@
+h3. Caracteristicile Server-ului MQTT
+
+- Vizualizare clienți conectați și abonați, deconectare forțată client: := ceva interesant
+- Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := ceva interesant
+- Autentificare clienți := ceva interesant
+- Implementare mecanism KeepAlive := ceva interesant
+- Implementare QoS 0,1,2 := ceva interesant
+- Implementare funcție de reținere (retain) a mesajelor := ceva interesant
+- Implementare mecanism LastWill := ceva interesant
+
