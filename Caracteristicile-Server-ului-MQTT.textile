@@ -1,6 +1,8 @@
 h3. Caracteristicile Server-ului MQTT
 
-- Vizualizare clienți conectați și abonați, deconectare forțată client: := ceva interesant
+- Vizualizare clienți conectați și abonați, deconectare forțată client: := În general, un serviciu reprezintă o extragere a resurselor informatice, iar un client nu trebuie să fie preocupat de performanțele serverului în timp ce îndeplinește solicitarea și furnizează răspunsul. Clientul trebuie să înțeleagă doar răspunsul bazat pe protocol de nivel aplicație, adică conținutul și formatarea datelor pentru serviciul solicitat.
+Clienții și serverele schimbă mesaje într-un model de mesagerie solicitare-răspuns. Clientul trimite o solicitare, iar serverul returnează un răspuns. Acest schimb de mesaje este un exemplu de comunicare între proces. Pentru a comunica, calculatoarele trebuie să aibă un limbaj comun și trebuie să respecte reguli astfel încât atât clientul cât și serverul să știe la ce să se aștepte. Limba și regulile de comunicare sunt definite într-un protocol de comunicare. 
+Modelul client-server este o structură care distribuie sarcini între furnizorii de resurse sau servicii numite servere și elementele care solicită resurse sau servicii, numite clienți.[1] Adesea, clienții și serverele se află pe mașini fizice diferite și comunică printr-o rețea, dar atât clientul cât și serverul pot sta în același sistem sau pot comunica prin alte mijloace (socket Unix, vsock etc.).
 - Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := ceva interesant
 - Autentificare clienți := ceva interesant
 - Implementare mecanism KeepAlive := ceva interesant
