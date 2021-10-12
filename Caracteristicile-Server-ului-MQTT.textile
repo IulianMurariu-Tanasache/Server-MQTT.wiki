@@ -10,6 +10,9 @@ h3. Caracteristicile Server-ului MQTT
 #  QoS 1 – Brokerul încearcă să transmită mesajul și apoi așteaptă un răspuns de confirmare din partea abonatului. Dacă nu se primește o confirmare într-un interval de timp specificat, mesajul este trimis din nou. Folosind această metodă, abonatul poate primi mesajul de mai multe ori dacă brokerul nu primește la timp confirmarea abonatului. Aceasta este uneori denumită „at least once delivery”.
 #  QoS 2 – Clientul și brokerul utilizează o strângere de mână în patru pași pentru a se asigura că mesajul este primit și că acesta este primit o singură dată. Aceasta este uneori denumită „exactly once delivery”.
 
+Pentru situațiile în care comunicațiile sunt fiabile, dar limitate, QoS 0 poate fi cea mai bună opțiune. Pentru situațiile în care comunicațiile nu sunt de încredere, dar în care conexiunile nu sunt la fel de limitate de resurse, atunci QoS 2 ar fi cea mai bună opțiune. QoS 1 oferă un fel de cea mai bună soluție din ambele lumi, dar necesită ca aplicația care primește datele să știe să gestioneze duplicatele.
+Atât pentru QoS 1 cât și pentru QoS 2, mesajele sunt salvate sau puse în coadă pentru clienții care nu sunt conectati și care au o sesiune persistentă stabilită. Aceste mesaje sunt trimise din nou (în funcție de nivelul QoS corespunzător) odată ce clientul este din nou online.
+
 - Implementare funcție de reținere (retain) a mesajelor := ceva interesant
 - Implementare mecanism LastWill := ceva interesant
 
