@@ -8,10 +8,10 @@ Conexiunile, așa cum am indicat și eu, sunt făcute prin TCP / IP, iar serveru
 
 Pentru ca conexiunea să fie posibilă, nu este nevoie doar de clienți, servere și porturi. Și alții pachete sau mesaje trimise pentru ca comunicarea să aibă loc:
 
-Stabiliți conexiunea: CONECTARE mesaj / pachet trimis de client cu toate informațiile necesare. Aceste informații includ ID-ul clientului, numele de utilizator, parola etc. Brokerul sau serverul răspunde cu un pachet CONNACK care va informa clientul că conexiunea a fost acceptată, respinsă etc.
-Trimiteți și primiți mesaje: odată ce conexiunea este stabilită, se publică pachetele sau mesajele cu subiectul și sarcina utilă a mesajului trimis brokerului. Pe de altă parte, clientul sau clienții interesați folosesc pachetele SUBSCRIBE și UNSUSCRIBE pentru a se abona sau a retrage respectivul abonament. Brokerul va răspunde, de asemenea, cu un pachet SUBACK și respectiv UNSUBACK pentru a raporta succesul operațiunii solicitate de client.
-Menținerea conexiunii: pentru a garanta că conexiunea rămâne deschisă, clienții pot trimite periodic un pachet PINGREQ care va fi asociat cu un pachet PINGRESP de pe server.
-Încheie conexiunea: când un client se deconectează, acesta trimite un pachet DISCONNECT pentru a raporta acel eveniment.
+*Stabiliți conexiunea:* CONECTARE mesaj / pachet trimis de client cu toate informațiile necesare. Aceste informații includ ID-ul clientului, numele de utilizator, parola etc. Brokerul sau serverul răspunde cu un pachet CONNACK care va informa clientul că conexiunea a fost acceptată, respinsă etc.
+*Trimiteți și primiți mesaje:* odată ce conexiunea este stabilită, se publică pachetele sau mesajele cu subiectul și sarcina utilă a mesajului trimis brokerului. Pe de altă parte, clientul sau clienții interesați folosesc pachetele SUBSCRIBE și UNSUSCRIBE pentru a se abona sau a retrage respectivul abonament. Brokerul va răspunde, de asemenea, cu un pachet SUBACK și respectiv UNSUBACK pentru a raporta succesul operațiunii solicitate de client.
+*Menținerea conexiunii:* pentru a garanta că conexiunea rămâne deschisă, clienții pot trimite periodic un pachet PINGREQ care va fi asociat cu un pachet PINGRESP de pe server.
+*Încheie conexiunea:* când un client se deconectează, acesta trimite un pachet DISCONNECT pentru a raporta acel eveniment.
 Modelul client-server este o structură care distribuie sarcini între furnizorii de resurse sau servicii numite servere și elementele care solicită resurse sau servicii, numite clienți.[1] Adesea, clienții și serverele se află pe mașini fizice diferite și comunică printr-o rețea, dar atât clientul cât și serverul pot sta în același sistem sau pot comunica prin alte mijloace (socket Unix, vsock etc.).
 
 - Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := ceva interesant
