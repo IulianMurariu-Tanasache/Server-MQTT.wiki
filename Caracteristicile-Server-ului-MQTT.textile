@@ -1,7 +1,6 @@
 h3. Caracteristicile Server-ului MQTT
 
 - Vizualizare clienți conectați și abonați, deconectare forțată client: := 
-
 Utilizează protocolul MQTT un filtru, pentru mesajele care sunt trimise fiecărui client, pe baza unor subiecte sau subiecte care sunt organizate ierarhic. În acest fel, un client poate posta un mesaj pe un anumit subiect. În acest fel, toți acei clienți sau dispozitive conectate care se abonează la subiect vor primi mesaje prin intermediul brokerului.
 
 La fel ca MQ, mesajele vor rămâne în coadă și nu se pierd până când clientul nu a primit acel mesaj.
