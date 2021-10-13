@@ -18,7 +18,7 @@ Modelul client-server este o structură care distribuie sarcini între furnizori
 - Autentificare clienți := Vom realiza o interfata in Python utliziand Tkinter, ce va contine 2 campuri, ujnul pentru username si unul pentru password. Informatiile din cele doua campuri urmand sa fie stocate si criptate intr-o structura de date. 
 - Implementare mecanism KeepAlive := MQTT include o funcție de păstrare în viață care oferă o soluție pentru problema conexiunilor pe jumătate deschise (sau cel puțin face posibilă evaluarea dacă conexiunea este încă deschisă).
 
-:=Mecanismul KeepAlive asigură că conexiunea dintre broker și client este încă deschisă și că brokerul și clientul sunt conștienți că sunt conectați. Când clientul stabilește o conexiune cu brokerul, acesta comunică brokerului un interval de timp în secunde. Acest interval definește durata maximă pe care brokerul și clientul nu le pot comunica între ele.
+Mecanismul KeepAlive asigură că conexiunea dintre broker și client este încă deschisă și că brokerul și clientul sunt conștienți că sunt conectați. Când clientul stabilește o conexiune cu brokerul, acesta comunică brokerului un interval de timp în secunde. Acest interval definește durata maximă pe care brokerul și clientul nu le pot comunica între ele.
 
 KeepAlive este intervalul maxim de timp care este permis să treacă între punctul în care Clientul termină transmiterea unui pachet de control și punctul în care începe să trimită următorul. Este responsabilitatea Clientului să se asigure că intervalul între pachetele de control trimise nu depășește valoarea Keep Alive. În absența trimiterii oricăror alte pachete de control, Clientul TREBUIE să trimită un pachet PINGREQ. "
 
