@@ -16,7 +16,9 @@ Modelul client-server este o structură care distribuie sarcini între furnizori
 
 - Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := In acest sens se va implementa un mecanism care sa salveze informatiile intr-o lista/stiva pentru ca mai apoi, prin apelul unei functii sa primim informatia ceruta.
 - Autentificare clienți := Vom realiza o interfata in Python utliziand Tkinter, ce va contine 2 campuri, ujnul pentru username si unul pentru password. Informatiile din cele doua campuri urmand sa fie stocate si criptate intr-o structura de date. 
-- Implementare mecanism KeepAlive := ceva interesant
+- Implementare mecanism KeepAlive := MQTT include o funcție de păstrare în viață care oferă o soluție pentru problema conexiunilor pe jumătate deschise (sau cel puțin face posibilă evaluarea dacă conexiunea este încă deschisă).
+
+Mecanismul KeepAlive asigură că conexiunea dintre broker și client este încă deschisă și că brokerul și clientul sunt conștienți că sunt conectați. Când clientul stabilește o conexiune cu brokerul, acesta comunică brokerului un interval de timp în secunde. Acest interval definește durata maximă pe care brokerul și clientul nu le pot comunica între ele.
 - Implementare QoS 0,1,2 := Un alt mod prin care MQTT reduce la minimum transmisiile sale este cu o construcție de mesaj mică, bine definită. Fiecare mesaj are un antet fix de doar 2 octeți. Se poate folosi un antet opțional, dar crește dimensiunea mesajului. Sarcina utilă a mesajului este limitată la doar 256 MB. Trei niveluri diferite ale calității serviciilor (QoS) permit proiectanților de rețea să aleagă între minimizarea transmiterii datelor și maximizarea fiabilității.
 
 #  QoS 0 – Oferă cantitatea minimă de transmisie a datelor. Cu acest nivel, fiecare mesaj este livrat unui abonat o dată fără confirmare. Nu există nicio modalitate de a ști dacă abonații au primit mesajul. Această metodă este uneori denumită „fire and forget” sau „at most once delivery”. Deoarece acest nivel presupune că livrarea este completă, mesajele nu sunt stocate pentru livrare către clienții deconectați care ulterior se reconectează.
