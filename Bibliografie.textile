@@ -6,3 +6,4 @@
 * https://developer.ibm.com/articles/iot-mqtt-why-good-for-iot/
 * https://www.openvision.ro/blog/academia-it/mqtt/
 * https://www.hwlibre.com/ro/MQTT/
+*https://www.hivemq.com/blog/mqtt-essentials-part-10-alive-client-take-over/
