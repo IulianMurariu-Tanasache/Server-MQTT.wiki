@@ -7,3 +7,4 @@
 * https://www.openvision.ro/blog/academia-it/mqtt/
 * https://www.hwlibre.com/ro/MQTT/
 * https://www.hivemq.com/blog/mqtt-essentials-part-10-alive-client-take-over/
+* https://www.hivemq.com/blog/mqtt-essentials-part-9-last-will-and-testament/
