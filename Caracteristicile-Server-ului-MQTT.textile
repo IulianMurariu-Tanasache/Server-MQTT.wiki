@@ -32,5 +32,4 @@ Pentru situațiile în care comunicațiile sunt fiabile, dar limitate, QoS 0 poa
 Atât pentru QoS 1 cât și pentru QoS 2, mesajele sunt salvate sau puse în coadă pentru clienții care nu sunt conectati și care au o sesiune persistentă stabilită. Aceste mesaje sunt trimise din nou (în funcție de nivelul QoS corespunzător) odată ce clientul este din nou online.
 
 - Implementare funcție de reținere (retain) a mesajelor := ceva interesant
-- Implementare mecanism LastWill := ceva interesant
-
+- Implementare mecanism LastWill := În MQTT, utilizați caracteristica Last Will and Testament (LWT) pentru a anunța alți clienți despre un client deconectat fără grație. Fiecare client își poate specifica ultimul mesaj de testament atunci când se conectează la un broker. Ultimul mesaj de testare este un mesaj MQTT normal cu un subiect, semnalizatorul mesajului reținut, QoS și sarcină utilă. Brokerul stochează mesajul până când detectează că clientul s-a deconectat fără grație. Ca răspuns la deconectarea lipsită de grație, brokerul trimite ultimul mesaj tuturor clienților abonați la subiectul ultimului mesaj. Dacă clientul se deconectează grațios cu un mesaj corect DECONECTARE, brokerul renunță la mesajul LWT stocat.
