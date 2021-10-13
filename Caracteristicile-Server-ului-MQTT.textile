@@ -14,7 +14,7 @@ Pentru ca conexiunea să fie posibilă, nu este nevoie doar de clienți, servere
 *Încheie conexiunea:* când un client se deconectează, acesta trimite un pachet DISCONNECT pentru a raporta acel eveniment.
 Modelul client-server este o structură care distribuie sarcini între furnizorii de resurse sau servicii numite servere și elementele care solicită resurse sau servicii, numite clienți.[1] Adesea, clienții și serverele se află pe mașini fizice diferite și comunică printr-o rețea, dar atât clientul cât și serverul pot sta în același sistem sau pot comunica prin alte mijloace (socket Unix, vsock etc.).
 
-- Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := ceva interesant
+- Vizualizarea istoricului pentru ultimele 10 valori publicate/topic := In acest sens se va implementa un mecanism care sa salveze informatiile intr-o lista/stiva pentru ca mai apoi, prin apelul unei functii sa primim informatia ceruta.
 - Autentificare clienți := ceva interesant
 - Implementare mecanism KeepAlive := ceva interesant
 - Implementare QoS 0,1,2 := Un alt mod prin care MQTT reduce la minimum transmisiile sale este cu o construcție de mesaj mică, bine definită. Fiecare mesaj are un antet fix de doar 2 octeți. Se poate folosi un antet opțional, dar crește dimensiunea mesajului. Sarcina utilă a mesajului este limitată la doar 256 MB. Trei niveluri diferite ale calității serviciilor (QoS) permit proiectanților de rețea să aleagă între minimizarea transmiterii datelor și maximizarea fiabilității.
