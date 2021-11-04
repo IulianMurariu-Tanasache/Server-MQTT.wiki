@@ -1,0 +1,16 @@
+h3. Reprezentarea datelor
+
+p. Datele care sunt transmise între clienți și server sunt reprezentate în binar și împărțite în octeți. În funcție de tipul de date, acestea sunt reprezentaet și transmise în moduri diferite:
+
+* *Șiruri de caractere UTF-8*: fiecare șir de caractere în UTF-8 este precedat de 2 octeți care reprezintă lungimea în bytes a șirului de caractere (big-endian), astfel că lungimea maximă a unui șir poate fi de 65535 bytes. Există o serie de caractere care nu pot fi transmise, altfel pachetul respectiv este malformat. Printe aceste caractere se numără caracterul null, caractere de control, non-caractere, șamd. 
+
+* *Întregi*: într-un singur octet încap numere până la 127. Cel mai significaativ bit se numește _bit de continuare_ și înseamnă dacă urmează alți bytes din nmumăr după el sau nu. Un întreg poate fi reprezentat pe maxim 4 octeți.
+
+* *Date binare*: Se reprezintă într-un mod asemănător cu șirurile UTF-8, fiind precedate de un întreg pe 2 bytes ce reprezintă numărul de octeți transmiși.
+
+h3. Formatul pachetelor de control
+
+p. Pachetele MQTT de control sunt formate din 3 părți care sunt întotdeauna în aceeași ordine:
+# Antet fix, prezent în orice pachet MQTT: Primul octet al antetului fix este împărțit în două, partea mai semnificativă reprezintă tipul pachetului, cealaltă parte reprezintă flag-uri specifice fiecărui pachet. După urmează un întreg variabil care reprezintă lungimea în bytes a pachetului.
+# Antet variabil, prezent în unele pachete: Conținutul acestuia variază în funcștie de pachet, dar comune sunt identificatorul de pachet, set de proprietăți și codul de rațiune. 
+# încărcătură, prezentă în unele pachete: Reprezintă conținuul pachetului, mesajul efectiv care trebuie transmis.
