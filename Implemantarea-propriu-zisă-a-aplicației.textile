@@ -6,4 +6,4 @@ Tabela subiectelor va stoca toate subiectele de pe sever și va avea o funcțion
 
 Tabela cu opțiuni, va conține 2 butoane. Primul buton va realiza deconectarea forțată a clientului din server, iar cel de al doilea de a afișa ultimele 10 subiecte transmise de către clientul respectiv către server.
 
-De asemenea, va exista și un meniu de configurări, pentru a seta diverse opțiuni, precum Qos-ul sau dacă va fi activă opțiunea de retain.
+De asemenea, va exista și un meniu de configurări, pentru a seta diverse opțiuni, precum QoS-ul sau dacă va fi activă opțiunea de retain.
