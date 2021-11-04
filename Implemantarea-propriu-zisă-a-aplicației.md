@@ -1,3 +1,5 @@
+h3.Implemantarea propriu zisă a aplicației
+
 În scopul relaizarii temei de proiect, se va implementa aplicația serverului MQTT, ce va constă din interfață grafică realizată în Python utilizând librăria Tkinter. În acest sens ne-am gândit că interfață să prezinte 3 tabele, după cum urmează: tabela cu subiecte, tabela clienți și tabela cu opțiuni. Fiecare dintre cele 3 tabele va avea operații și date specifice. 
 
 Tabela ce va subiectele va stoca toate subiectele de pe sever și va avea o funcționalitatea de a afișa pe tabela cu clienți, toți clienții abonați la acel subiect.
