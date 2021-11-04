@@ -1,7 +1,8 @@
 h3. Cuprins:
 
 * "Home":https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki
-* "Ce este un server MQTT?":https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/1.-Ce-este-un-server-MQTT%3F
+* "Ce este un server MQTT?":https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/1.-Ce-este-un-server-MQTT%3F  
+* "Modalitatea de transmitere a datelor":https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/Modalitatea-de-transmitere-a-datelor
 * "Caracteristici ale Server-ului MQTT":https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/Caracteristicile-Server-ului-MQTT
 * "Bibliografie":https://github.com/IulianMurariu-Tanasache/Server-MQTT/wiki/Bibliografie
 
