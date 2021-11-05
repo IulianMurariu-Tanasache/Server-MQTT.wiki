@@ -12,5 +12,5 @@ h3. Formatul pachetelor de control
 
 p. Pachetele MQTT de control sunt formate din 3 părți care sunt întotdeauna în aceeași ordine:
 # Antet fix, prezent în orice pachet MQTT: Primul octet al antetului fix este împărțit în două, partea mai semnificativă reprezintă tipul pachetului, cealaltă parte reprezintă flag-uri specifice fiecărui pachet. După urmează un întreg variabil care reprezintă lungimea în bytes a pachetului.
-# Antet variabil, prezent în unele pachete: Conținutul acestuia variază în funcștie de pachet, dar comune sunt identificatorul de pachet, set de proprietăți și codul de rațiune. 
+# Antet variabil, prezent în unele pachete: Conținutul acestuia variază în funcție de pachet, dar comune sunt identificatorul de pachet, set de proprietăți și codul de rațiune. 
 # încărcătură, prezentă în unele pachete: Reprezintă conținuul pachetului, mesajul efectiv care trebuie transmis.
